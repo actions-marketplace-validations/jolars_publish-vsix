@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>jolars/renovate-config"],
+  "enabledManagers": ["github-actions", "npm"],
+  "includePaths": [".github/**", "action.yml", "package.json"],
+  "packageRules": [
+    {
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "matchIsBreaking": false,
+      "groupName": "npm development dependencies"
+    }
+  ]
+}
